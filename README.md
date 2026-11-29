@@ -8,8 +8,8 @@ This repo has two parts, and they are kept apart on purpose:
 - **A working prototype.** An ESP32 with two DHT22 sensors, a Python logger and a live dashboard. It tests the dew-collection idea on a 1:350 tabletop model, using real recorded data.
 - **An engineering model.** A five-layer material design and step-by-step calculations for a full-size 50-storey tower in Bahrain. These are theory and have not been built.
 
-[![Live Dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://YOUR-APP-NAME.streamlit.app)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/SkynovaX-Adaptive-Facade/blob/main/notebooks/SkynovaX_Bahrain_Simulator.ipynb)
+[![Live Dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://skynovax.streamlit.app)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PK99-math/SkynovaX-Adaptive-Facade/blob/main/notebooks/SkynovaX_Bahrain_Simulator.ipynb)
 
 <!--
   DEMO VIDEO: On github.com, open this README, click the pencil (Edit), then drag your
@@ -17,7 +17,12 @@ This repo has two parts, and they are kept apart on purpose:
   https://github.com/user-attachments/assets/... — keep that link on its own line and it
   shows as a video player. Free accounts can upload videos up to 10 MB.
 -->
-**▶ 17-second demo:** _drag `SkynovaX_demo.mp4` here_
+**▶ 17-second demo:**
+
+
+
+https://github.com/user-attachments/assets/7d1e0e31-0ede-42f9-bb78-2922d0c0f8c3
+
 
 ---
 
@@ -40,8 +45,8 @@ No layer material has been made or tested yet. The prototype measures temperatur
 
 | | What you can do |
 |---|---|
-| **[Live Dashboard](https://YOUR-APP-NAME.streamlit.app)** | Replay the real recorded ESP32 data through the same dashboard used at the competition. |
-| **[Bahrain Simulator (Colab)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/SkynovaX-Adaptive-Facade/blob/main/notebooks/SkynovaX_Bahrain_Simulator.ipynb)** | Plot the real sensor data, then move sliders (temperature, humidity, sunlight, façade area) to see the modeled water, energy, CO₂ and money results. |
+| **[Live Dashboard](https://skynovax.streamlit.app)** | Replay the real recorded ESP32 data through the same dashboard used at the competition. |
+| **[Bahrain Simulator (Colab)](https://colab.research.google.com/github/PK99-math/SkynovaX-Adaptive-Facade/blob/main/notebooks/SkynovaX_Bahrain_Simulator.ipynb)** | Plot the real sensor data, then move sliders (temperature, humidity, sunlight, façade area) to see the modeled water, energy, CO₂ and money results. |
 
 ---
 
@@ -205,6 +210,5 @@ When the logger runs, it adds new rows to the end of `SkynovaX_Baseline.csv`.
 
 - **Pratham Sumeet Khopkar**: ESP32 firmware, logger and dashboard software, engineering calculations, report and presentation
 - **Akshat Suresh Kumar**: design and build of the 1:350 tabletop model
-- **Project guide:** Narinder Kaur
 
-Project post on LinkedIn: _add link_
+Demo video featured on my LinkedIn: https://www.linkedin.com/in/pratham-khopkar-915722405/
