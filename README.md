@@ -1,7 +1,5 @@
 # SkynovaX — Adaptive Building Façade for Gulf Climates
 
-**BSIC 2026 (Bahrain) · 2nd place, Junior division**
-
 SkynovaX is a building skin designed for hot, humid places like Bahrain. It is meant to keep buildings cooler, pull drinking water out of the air, and capture CO₂.
 This repo has two parts, and they are kept apart on purpose:
 
